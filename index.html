@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111b"><title>اطلس آناتومی سه‌بعدی | Human Anatomy Atlas</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#07111b;--panel:#0d1b29;--panel2:#122437;--line:#263c50;--text:#e9f1f7;--muted:#91a7b9;--cyan:#6ed4df;--gold:#e4c27e;--red:#df7779}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:Vazirmatn,system-ui,sans-serif}body{background:radial-gradient(ellipse at 50% 0,#152a3a 0,#07111b 55%)}button,input{font:inherit}button{cursor:pointer;color:inherit}header{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-bottom:1px solid #22384a;background:#081521e8;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}.brand{display:flex;align-items:center;gap:11px;font-weight:800}.logo{width:37px;height:37px;border-radius:12px;background:linear-gradient(140deg,#8be3df,#5c91bd);color:#07141e;display:grid;place-items:center;font-size:21px}.brand small{display:block;color:#89a3b6;font-size:9px;font-weight:400;letter-spacing:1.1px}.headmeta{display:flex;align-items:center;gap:9px;color:#a8bdcc;font-size:10px}.chip{padding:7px 11px;border:1px solid #2a4357;background:#102235;border-radius:30px}.live{display:inline-block;width:7px;height:7px;background:#67d6a5;border-radius:50%;margin-left:6px}
+main{max-width:1700px;margin:auto;padding:13px;display:grid;grid-template-columns:245px minmax(400px,1fr) 280px;gap:12px;min-height:calc(100vh - 64px)}.panel{background:linear-gradient(155deg,#102235f5,#0b1927f5);border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0;box-shadow:0 15px 40px #0003}.panel h2{font-size:13px;margin:0 0 4px}.muted{font-size:10px;color:var(--muted);line-height:1.9;margin:0 0 13px}.eyebrow{font-size:9px;color:#7694aa;letter-spacing:.5px;margin:16px 0 8px}.colorlegend{display:flex;flex-wrap:wrap;gap:7px 10px;margin:2px 0 10px}.colorlegend span{display:inline-flex;align-items:center;gap:5px;font-size:8px;color:#a9bfce}.colorlegend i{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 8px color-mix(in srgb,var(--c),transparent 40%)}.layerlist{display:grid;gap:7px}.systemgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.sysbtn{border:1px solid #294358;background:#0b1a28;color:#c5d6e2;border-radius:9px;padding:8px 6px;font-size:9px;text-align:center}.sysbtn:hover,.sysbtn.active{border-color:var(--cyan);background:#153448;color:#fff}.sysnote{font-size:9px;color:#829caf;line-height:1.9;margin-top:8px}.layer{display:flex;align-items:center;gap:9px;width:100%;border:1px solid #263f54;background:#102236;border-radius:10px;padding:9px;text-align:right;font-size:10px}.layer:hover,.layer.active{border-color:var(--cyan);background:#153145}.swatch{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 9px var(--c)}.layer input{margin-right:auto;accent-color:#6ed4df}.controlgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.control{border:1px solid #2b465b;background:#0b1a28;color:#c5d6e2;border-radius:9px;padding:8px 5px;font-size:9px}.control:hover,.control.active{border-color:var(--cyan);background:#153448;color:white}.range{width:100%;accent-color:var(--cyan)}.range-row{font-size:9px;color:#a9bfce;display:flex;justify-content:space-between;margin:9px 0 3px}.stage{min-width:0;display:flex;flex-direction:column;gap:9px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}.tabs,.tools{display:flex;gap:5px;flex-wrap:wrap}.tab{border:1px solid #294358;background:#102236;color:#a9c0d0;border-radius:8px;padding:7px 10px;font-size:9px}.tab.active,.tab:hover{color:#eafaff;border-color:#65cbd5;background:#153346}.viewer{position:relative;flex:1;min-height:660px;border:1px solid #294156;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#29495a 0,#102638 52%,#07111b 100%);box-shadow:0 20px 60px #0005}#scene{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}.viewtop{position:absolute;top:12px;right:13px;left:13px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.viewtop>*{pointer-events:auto}.viewtag{background:#071521c9;border:1px solid #2c475b;color:#d0e0e9;border-radius:30px;padding:7px 10px;font-size:9px}.iconbtn{width:31px;height:31px;border-radius:9px;border:1px solid #2a465b;background:#102337;color:#dcebf4}.iconbtn:hover{border-color:var(--cyan)}.viewhint{position:absolute;top:54px;right:14px;background:#081725aa;border-radius:8px;padding:6px 9px;color:#90aabc;font-size:9px;pointer-events:none}.bottomhint{position:absolute;bottom:12px;right:14px;left:14px;display:flex;justify-content:space-between;align-items:end;pointer-events:none;color:#91a9ba;font-size:9px}.bottomhint b{display:block;color:#d6e6ef;font-size:10px;letter-spacing:1px}.loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;background:#081521cc;z-index:2;text-align:center;padding:25px}.spinner{width:35px;height:35px;border:3px solid #294458;border-top-color:var(--cyan);border-radius:50%;animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.loadtext{font-size:11px;color:#d9e8f1}.loadsub{font-size:9px;color:#8da8ba;max-width:360px;line-height:2}.error{color:#ffc1b8}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.stat{background:#0d1b29;border:1px solid #263d52;border-radius:11px;padding:8px 10px}.stat b{display:block;font-size:13px;color:#dff7f8}.stat span{font-size:9px;color:#829caf}
+.search{width:100%;border:1px solid #2a4358;background:#091827;color:#eaf3f8;border-radius:9px;padding:9px;font-size:10px;outline:none}.search:focus{border-color:var(--cyan)}.structlist{display:grid;gap:5px;max-height:300px;overflow:auto;margin-top:8px}.struct{display:flex;justify-content:space-between;gap:7px;text-align:right;background:#102236;border:1px solid #233d52;color:#c6d6e1;border-radius:8px;padding:7px 8px;font-size:9px}.struct:hover,.struct.selected{border-color:#6ed4df;color:white;background:#163246}.struct small{color:#7f9caf;direction:ltr}.info{margin-top:12px;background:#091927;border:1px solid #263f54;border-radius:12px;padding:12px}.info-name{font-size:17px;font-weight:700}.info-en{font-size:9px;color:var(--cyan);direction:ltr;text-align:right;letter-spacing:.5px;margin-top:2px}.info-desc{font-size:10px;color:#b5c8d6;line-height:2.1;margin:10px 0}.fact{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #1e3448;padding-top:7px;margin-top:7px;font-size:9px;color:#89a2b6}.fact b{color:#d8e6ee;font-weight:500}.notice{font-size:9px;color:#7f9caf;line-height:1.9;margin-top:12px}.credit{font-size:8px;color:#68849a;line-height:1.8;margin-top:12px}.modalback{position:fixed;inset:0;background:#020812c9;display:none;align-items:center;justify-content:center;z-index:20;padding:14px}.modalback.show{display:flex}.modal{width:min(430px,100%);background:#102236;border:1px solid #35536b;border-radius:16px;padding:18px}.modal h3{margin:0 0 8px;font-size:15px}.modal p{font-size:10px;color:#b4c8d6;line-height:2}.modal button{background:#0b1a29;border:1px solid #2c4b62;border-radius:9px;padding:8px 10px;font-size:10px;margin:4px}.modal .close{float:left}
+@media(max-width:1100px){main{grid-template-columns:220px minmax(340px,1fr)}.right{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.right>h2,.right>.muted,.right>.search,.right>.eyebrow{grid-column:1/-1}.structlist{max-height:220px}.viewer{min-height:600px}}
+@media(max-width:700px){header{height:58px;padding:0 10px}.headmeta .chip{display:none}main{display:flex;flex-direction:column;padding:8px}.stage{order:1}.viewer{min-height:560px;flex:none}.left{order:2}.right{order:3;display:flex}.layerlist{grid-template-columns:1fr 1fr}.structlist{max-height:240px}.toolbar{align-items:flex-start}.stats{gap:5px}.stat{padding:7px}.stat b{font-size:11px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header><div class="brand"><div class="logo">✚</div><div>اطلس آناتومی سه‌بعدی<small>INTERACTIVE HUMAN ANATOMY ATLAS</small></div></div><div class="headmeta"><span class="chip"><i class="live"></i>مدل سه‌بعدی واقعی</span><span class="chip">آموزشی · فارسی</span></div></header>
+<main>
+<aside class="panel left">
+<h2>لایه‌های آناتومی</h2><p class="muted">هر لایه را جداگانه روشن یا خاموش کن.</p>
+<div class="layerlist">
+<label class="layer" style="--c:#d2a28f"><span class="swatch"></span>پوست و پوشش بدن<input type="checkbox" data-layer="skin" checked></label>
+<label class="layer" style="--c:#e4d7b4"><span class="swatch"></span>اسکلت<input type="checkbox" data-layer="skeleton" checked></label>
+<label class="layer" style="--c:#bd626d"><span class="swatch"></span>عضلات<input type="checkbox" data-layer="muscles"></label>
+<label class="layer" style="--c:#df987c"><span class="swatch"></span>اندام‌های داخلی<input type="checkbox" data-layer="organs" checked></label>
+<label class="layer" style="--c:#d75f68"><span class="swatch"></span>رگ‌های خونی<input type="checkbox" data-layer="vessels" checked></label>
+<label class="layer" style="--c:#e4c66e"><span class="swatch"></span>دستگاه عصبی<input type="checkbox" data-layer="nerves" checked></label>
+</div>
+<div class="eyebrow">راهنمای رنگ‌بندی آناتومیک</div>
+<div class="colorlegend"><span><i style="--c:#f0c4a8"></i>پوست</span><span><i style="--c:#e8dfc7"></i>استخوان</span><span><i style="--c:#b94f59"></i>عضله</span><span><i style="--c:#d97855"></i>اندام‌ها</span><span><i style="--c:#d94b4b"></i>سرخرگ</span><span><i style="--c:#4d8fd1"></i>سیاهرگ</span><span><i style="--c:#e8c34f"></i>عصب</span></div>
+<div class="eyebrow">نمایش جداگانه دستگاه‌های بدن</div>
+<div class="systemgrid" id="bodySystems">
+<button class="sysbtn active" data-body-system="all">نمایش کل بدن</button>
+<button class="sysbtn" data-body-system="skeletal">اسکلتی</button>
+<button class="sysbtn" data-body-system="muscular">عضلانی</button>
+<button class="sysbtn" data-body-system="nervous">عصبی</button>
+<button class="sysbtn" data-body-system="respiratory">تنفسی</button>
+<button class="sysbtn" data-body-system="digestive">گوارشی</button>
+<button class="sysbtn" data-body-system="cardiovascular">قلبی‌عروقی</button>
+<button class="sysbtn" data-body-system="urinary">ادراری</button>
+<button class="sysbtn" data-body-system="reproductive">تولیدمثل مردانه</button>
+<button class="sysbtn" data-body-system="endocrine">درون‌ریز</button>
+<button class="sysbtn" data-body-system="lymphatic">لنفاوی</button>
+</div>
+<div class="sysnote" id="systemNote">یک دستگاه را انتخاب کن تا اجزای مربوط به آن جداگانه نمایش داده شوند.</div>
+<div class="eyebrow">ابزارهای مشاهده</div><div class="controlgrid">
+<button class="control" id="front">نمای روبه‌رو</button><button class="control" id="back">نمای پشت</button><button class="control" id="leftView">نمای چپ</button><button class="control" id="rightView">نمای راست</button><button class="control" id="reset">بازنشانی دوربین</button><button class="control" id="spin">چرخش خودکار</button><button class="control" id="isolate">فقط عضو انتخابی</button><button class="control" id="showAll">نمایش همه</button>
+</div>
+<div class="eyebrow">شفافیت پوست</div><div class="range-row"><span>شفاف</span><b id="opacityValue">۳۲٪</b></div><input class="range" id="opacity" type="range" min="5" max="100" value="32">
+<div class="notice">راهنما: با کشیدن انگشت یا ماوس مدل را بچرخان؛ با اسکرول یا دو انگشت بزرگ‌نمایی کن؛ روی هر ساختار کلیک کن تا انتخاب شود.</div>
+</aside>
+<section class="stage">
+<div class="toolbar"><div class="tabs"><button class="tab active" data-preset="all">نمای کلی</button><button class="tab" data-preset="skeleton">اسکلت</button><button class="tab" data-preset="muscles">عضلات</button><button class="tab" data-preset="organs">اندام‌ها</button><button class="tab" data-preset="nerves">اعصاب</button></div><div class="tools"><button class="iconbtn" id="zoomIn" title="بزرگ‌نمایی">＋</button><button class="iconbtn" id="zoomOut" title="کوچک‌نمایی">－</button><button class="iconbtn" id="full" title="تمام صفحه">⛶</button></div></div>
+<div class="viewer" id="viewer"><canvas id="scene"></canvas><div class="loading" id="loading"><div class="spinner"></div><div class="loadtext">در حال بارگذاری مدل آناتومیک سه‌بعدی…</div><div class="loadsub">مدل واقعی شامل ساختارهای جداگانه پوست، استخوان‌ها، عضلات، اندام‌ها، رگ‌ها و اعصاب است. بارگذاری اولیه ممکن است کمی زمان ببرد.</div></div><div class="viewtop"><span class="viewtag">MALE ANATOMY · 3D MODEL</span><span class="viewtag" id="selectedTag">هیچ ساختاری انتخاب نشده</span></div><div class="viewhint" id="hint">برای چرخش، بکشید · برای انتخاب، کلیک کنید</div><div class="bottomhint"><div><b>HUMAN ANATOMY</b>مدل آموزشی تعاملی · رنگ‌بندی تشریحی</div><span id="modelStatus">در انتظار بارگذاری مدل</span></div></div>
+<div class="stats"><div class="stat"><b id="meshCount">—</b><span>ساختار قابل انتخاب</span></div><div class="stat"><b>۶</b><span>لایه اصلی بدن</span></div><div class="stat"><b>۳۶۰°</b><span>چرخش آزاد مدل</span></div></div>
+</section>
+<aside class="panel right">
+<h2>ساختارهای بدن</h2><p class="muted">برای جست‌وجو نام فارسی یا انگلیسی را وارد کن.</p>
+<input class="search" id="search" placeholder="مثلاً قلب، کبد، femur…" autocomplete="off">
+<div class="eyebrow">فهرست ساختارها</div><div class="structlist" id="structList"><div class="notice">پس از بارگذاری مدل، فهرست ساختارها اینجا نمایش داده می‌شود.</div></div>
+<div id="info"><div class="info"><div class="info-name">راهنمای آناتومی</div><p class="info-desc">روی یکی از ساختارهای مدل سه‌بعدی یا نام آن در فهرست کلیک کن تا اطلاعاتش نمایش داده شود. می‌توانی لایه‌ها را جداگانه روشن و خاموش کنی.</p><div class="fact"><span>نوع محتوا</span><b>آموزش آناتومی</b></div></div></div>
+<div class="credit">مدل سه‌بعدی: Open Anatomy 3D. داده‌های مدل با مجوز CC BY 4.0 منتشر شده‌اند و بر پایه BodyParts3D، HuBMAP و MakeHuman هستند. این اطلس برای آموزش است، نه تشخیص پزشکی. <a href="https://github.com/MervinR07/open-anatomy-3d/blob/main/ATTRIBUTION.md" target="_blank" rel="noopener" style="color:#7fcbd4">منبع و اعتباردهی</a>.</div>
+</aside>
+</main>
+<div class="modalback" id="errorModal"><div class="modal"><button class="close" id="closeError">×</button><h3>بارگذاری مدل انجام نشد</h3><p id="errorText">برای نمایش مدل واقعی، اتصال اینترنت و پشتیبانی مرورگر از WebGL لازم است. صفحه را با مرورگر به‌روز و اینترنت فعال دوباره باز کن.</p></div></div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+const $=s=>document.querySelector(s), canvas=$('#scene'), viewer=$('#viewer');
+const MODEL='https://cdn.jsdelivr.net/npm/open-anatomy-3d@0.1.0/models/anatomy-male.glb';
+const SYSTEMS=['skin','skeleton','muscles','organs','vessels','nerves'];
+const systemFa={skin:'پوست و پوشش بدن',skeleton:'دستگاه اسکلتی',muscles:'دستگاه عضلانی',organs:'اندام‌های داخلی',vessels:'رگ‌های خونی',nerves:'دستگاه عصبی'};
+const fa={brain:'مغز',heart:'قلب',lung_l:'ریه چپ',lung_r:'ریه راست',liver:'کبد',stomach:'معده',kidney_l:'کلیه چپ',kidney_r:'کلیه راست',urinary_bladder:'مثانه',bladder:'مثانه',spinal_cord:'نخاع',trachea:'نای',esophagus:'مری',pancreas:'لوزالمعده',spleen:'طحال',small_intestine:'روده باریک',large_intestine:'روده بزرگ',colon:'روده بزرگ',appendix:'آپاندیس',gallbladder:'کیسه صفرا',thyroid:'غده تیروئید',aorta:'آئورت',vena_cava:'ورید اجوف',femur_l:'استخوان ران چپ',femur_r:'استخوان ران راست',skull:'جمجمه',mandible:'فک پایین',sternum:'جناغ',rib_cage:'قفسه سینه',pelvis:'لگن',sacrum:'استخوان خاجی',clavicle_l:'ترقوه چپ',clavicle_r:'ترقوه راست',humerus_l:'استخوان بازوی چپ',humerus_r:'استخوان بازوی راست',radius_l:'زند زبرین چپ',radius_r:'زند زبرین راست',ulna_l:'زند زیرین چپ',ulna_r:'زند زیرین راست',patella_l:'کشکک چپ',patella_r:'کشکک راست',tibia_l:'درشت‌نی چپ',tibia_r:'درشت‌نی راست',fibula_l:'نازک‌نی چپ',fibula_r:'نازک‌نی راست',spine_cervical:'مهره‌های گردنی',spine_thoracic:'مهره‌های سینه‌ای',spine_lumbar:'مهره‌های کمری',testis_l:'بیضه چپ',testis_r:'بیضه راست',prostate:'پروستات',penis:'آلت تناسلی',vas_deferens_l:'مجرای وابران چپ',vas_deferens_r:'مجرای وابران راست'};
+const descriptions={heart:['قلب','اندامی ماهیچه‌ای در قفسه سینه است که با انقباض منظم، خون را در گردش ریوی و عمومی به حرکت درمی‌آورد.','قفسه سینه، میان دو ریه','پمپاژ خون','گردش خون'],brain:['مغز','مرکز اصلی پردازش اطلاعات و هماهنگی فعالیت‌های بدن است و از بخش‌های مختلفی با وظایف تخصصی تشکیل می‌شود.','حفره جمجمه','پردازش اطلاعات و کنترل بدن','دستگاه عصبی'],lung_l:['ریه چپ','یکی از دو اندام تنفسی است. در کیسه‌های هوایی آن، اکسیژن و دی‌اکسیدکربن میان هوا و خون مبادله می‌شوند.','حفره سینه، سمت چپ','تبادل گازهای تنفسی','دستگاه تنفس'],lung_r:['ریه راست','یکی از دو اندام تنفسی است. در کیسه‌های هوایی آن، اکسیژن و دی‌اکسیدکربن میان هوا و خون مبادله می‌شوند.','حفره سینه، سمت راست','تبادل گازهای تنفسی','دستگاه تنفس'],liver:['کبد','غده‌ای بزرگ است که در سوخت‌وساز مواد، ذخیره برخی مواد مغذی و تولید صفرا نقش دارد.','بالای شکم، سمت راست','سوخت‌وساز و تولید صفرا','گوارش'],stomach:['معده','کیسه‌ای ماهیچه‌ای است که غذا را موقتاً نگه می‌دارد و با حرکات مکانیکی و شیره معده به هضم آن کمک می‌کند.','بالای شکم، بیشتر سمت چپ','ذخیره و هضم مکانیکی و شیمیایی غذا','گوارش'],kidney_l:['کلیه چپ','خون را پالایش می‌کند و در تنظیم آب، یون‌ها و تعادل اسید و باز بدن نقش دارد.','پشت حفره شکمی، سمت چپ','تولید ادرار و تنظیم ترکیب خون','دستگاه ادراری'],kidney_r:['کلیه راست','خون را پالایش می‌کند و در تنظیم آب، یون‌ها و تعادل اسید و باز بدن نقش دارد.','پشت حفره شکمی، سمت راست','تولید ادرار و تنظیم ترکیب خون','دستگاه ادراری'],liver:['کبد','غده‌ای بزرگ است که در سوخت‌وساز مواد، ذخیره برخی مواد مغذی و تولید صفرا نقش دارد.','بالای شکم، سمت راست','سوخت‌وساز و تولید صفرا','گوارش'],spinal_cord:['نخاع','بخشی از دستگاه عصبی مرکزی است که پیام‌ها را میان مغز و بخش‌های مختلف بدن منتقل می‌کند و در برخی بازتاب‌ها نقش دارد.','درون ستون مهره‌ها','انتقال پیام‌های عصبی و بازتاب‌ها','دستگاه عصبی']};
+let scene,camera,renderer,controls,root=null,systems={},objects=[],selected=null,spinning=false,baseMaterials=new Map(),initialCamera;
+try{init();loadModel()}catch(e){showError(e)}
+function init(){scene=new THREE.Scene();scene.background=new THREE.Color('#0b1c2a');scene.fog=new THREE.Fog('#0b1c2a',7,18);camera=new THREE.PerspectiveCamera(36,1,.05,100);camera.position.set(0,1.05,5.6);renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;scene.add(new THREE.HemisphereLight(0xc8e7ff,0x24303c,2.1));const key=new THREE.DirectionalLight(0xffe6d1,3.0);key.position.set(3,5,5);scene.add(key);const fill=new THREE.DirectionalLight(0x78b9e5,1.4);fill.position.set(-4,1,-3);scene.add(fill);const rim=new THREE.DirectionalLight(0x8be4e2,1.8);rim.position.set(0,3,-4);scene.add(rim);const floor=new THREE.GridHelper(8,32,0x315064,0x1b3447);floor.position.y=-.02;floor.material.transparent=true;floor.material.opacity=.28;scene.add(floor);controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.065;controls.minDistance=1.7;controls.maxDistance=9;controls.target.set(0,1,0);controls.update();initialCamera={position:camera.position.clone(),target:controls.target.clone()};window.addEventListener('resize',resize);resize();renderer.setAnimationLoop(()=>{if(spinning&&root)root.rotation.y+=.002;controls.update();renderer.render(scene,camera)});}
+function resize(){const w=viewer.clientWidth,h=viewer.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+function anatomyTint(mesh,sys){
+ const names=[];let n=mesh;while(n&&n!==root){if(n.name)names.push(n.name.toLowerCase());n=n.parent}
+ const key=names.join(' ');
+ let hex={skin:0xd9a58e,skeleton:0xe9dfc9,muscles:0x9f3549,organs:0xd97855,vessels:0xd94b4b,nerves:0xe8c34f}[sys]||0xd8c8b7;
+ if(sys==='organs'){
+  if(/lung|bronch/.test(key))hex=0xe99a91;
+  else if(/heart|cardiac/.test(key))hex=0xb83242;
+  else if(/liver/.test(key))hex=0x8e3f36;
+  else if(/kidney|renal/.test(key))hex=0x9b514d;
+  else if(/stomach|intestin|colon|esoph|duoden|rectum/.test(key))hex=0xd98b55;
+  else if(/brain|cerebr/.test(key))hex=0xd99a9d;
+  else if(/pancrea/.test(key))hex=0xe7a66e;
+  else if(/spleen/.test(key))hex=0x765078;
+  else if(/bladder|ureter/.test(key))hex=0xd4a0a0;
+  else if(/thyroid|pituitary|adrenal|pineal/.test(key))hex=0xa77aa8;
+  else if(/testis|prostate|penis|vas_defer|epidid/.test(key))hex=0xb88c9d;
+ }
+ if(sys==='vessels'){
+  if(/vein|vena|venous/.test(key))hex=0x4d8fd1;
+  else if(/arter|aorta|arterial/.test(key))hex=0xd94b4b;
+  else hex=0x8d79c7;
+ }
+ const mats=Array.isArray(mesh.material)?mesh.material:[mesh.material];
+ const colored=mats.map(old=>{const m=old.clone();if(m.color)m.color.setHex(hex);if('roughness' in m)m.roughness=sys==='skin'?.72:sys==='skeleton'?.58:.48;if('metalness' in m)m.metalness=0;if('envMapIntensity' in m)m.envMapIntensity=.65;if(m.emissive){m.emissive.setHex(sys==='organs'?0x160506:0x000000);m.emissiveIntensity=.08}m.needsUpdate=true;return m});
+ mesh.material=Array.isArray(mesh.material)?colored:colored[0];
+}
+async function loadModel(){try{const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);const gltf=await loader.loadAsync(MODEL);root=gltf.scene;scene.add(root);root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;if(o.geometry&&!o.geometry.attributes.normal)o.geometry.computeVertexNormals();o.userData.originalMaterial=o.material;o.userData.baseVisible=o.visible;const sys=ancestorSystem(o);if(sys){anatomyTint(o,sys);o.userData.system=sys;o.userData.structure=findStructureNode(o,sys);if(o.userData.structure&&!objects.includes(o.userData.structure))objects.push(o.userData.structure)}}});SYSTEMS.forEach(s=>{systems[s]=root.getObjectByName(s);if(systems[s])systems[s].visible=s!=='muscles'});const box=new THREE.Box3().setFromObject(root),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());root.position.sub(center);root.position.y-=box.min.y-center.y;const maxDim=Math.max(size.x,size.y,size.z);camera.position.set(0,maxDim*.58,maxDim*3.0);controls.target.set(0,maxDim*.50,0);controls.minDistance=maxDim*.65;controls.maxDistance=maxDim*6;controls.update();initialCamera={position:camera.position.clone(),target:controls.target.clone()};buildStructureList();applyOpacity();$('#meshCount').textContent=String(objects.length);$('#modelStatus').textContent='مدل با موفقیت بارگذاری شد';$('#loading').style.display='none';SYSTEMS.forEach(s=>{const input=document.querySelector(`[data-layer="${s}"]`);if(input)input.checked=!!systems[s]?.visible});}catch(e){console.error(e);$('#loading').innerHTML=`<div class="loadtext error">بارگذاری مدل ممکن نشد</div><div class="loadsub">این مدل سه‌بعدی از اینترنت بارگذاری می‌شود. اتصال اینترنت را بررسی کن و صفحه را دوباره باز کن.</div><button class="control" id="retry">تلاش دوباره</button>`;$('#retry').onclick=()=>location.reload();}}
+function ancestorSystem(o){let p=o;while(p&&p!==root){if(SYSTEMS.includes(p.name))return p.name;p=p.parent}return null}
+function findStructureNode(o,sys){let p=o,last=o;while(p&&p!==root&&p.name!==sys){if(p.name&&p.name!==sys)last=p;p=p.parent}return last}
+function displayName(key){return fa[key]||key.replace(/_/g,' ').replace(/\b[a-z]/g,c=>c.toUpperCase())}
+function buildStructureList(filter=''){const list=$('#structList');list.innerHTML='';const unique=new Map();objects.forEach(o=>{const key=o.name||o.uuid;if(!unique.has(key))unique.set(key,o)});const rows=[...unique.entries()].filter(([k,o])=>(displayName(k)+' '+k+' '+systemFa[o.parent?.name]).toLowerCase().includes(filter.toLowerCase()));rows.sort((a,b)=>displayName(a[0]).localeCompare(displayName(b[0]),'fa'));rows.forEach(([key,o])=>{const b=document.createElement('button');b.className='struct';b.innerHTML=`<span>${displayName(key)}</span><small>${key}</small>`;b.onclick=()=>selectStructure(o);list.append(b)});if(!rows.length)list.innerHTML='<div class="notice">ساختاری با این نام پیدا نشد.</div>'}
+function selectStructure(obj){selected=obj;const key=obj.name||'';const sys=ancestorSystem(obj)||obj.userData.system;const d=descriptions[key];$('#selectedTag').textContent=displayName(key);$('#info').innerHTML=`<div class="info"><div class="info-name">${displayName(key)}</div><div class="info-en">${key}</div><p class="info-desc">${d?d[1]:'این ساختار بخشی از '+(systemFa[sys]||'آناتومی بدن')+' است. برای مطالعه دقیق‌تر، نام لاتین آن را نیز بررسی کن.'}</p><div class="fact"><span>جایگاه</span><b>${d?d[2]:(systemFa[sys]||'بدن انسان')}</b></div><div class="fact"><span>عملکرد</span><b>${d?d[3]:'بخشی از ساختار بدن'}</b></div><div class="fact"><span>دستگاه</span><b>${d?d[4]:(systemFa[sys]||'—')}</b></div></div>`;document.querySelectorAll('.struct').forEach(b=>b.classList.toggle('selected',b.querySelector('small')?.textContent===key));focusObject(obj)}
+function focusObject(obj){const box=new THREE.Box3().setFromObject(obj);if(box.isEmpty())return;const c=box.getCenter(new THREE.Vector3());controls.target.copy(c);}
+const ray=new THREE.Raycaster(),pointer=new THREE.Vector2();let down=null;canvas.addEventListener('pointerdown',e=>down={x:e.clientX,y:e.clientY});canvas.addEventListener('click',e=>{if(!root||!down||Math.hypot(e.clientX-down.x,e.clientY-down.y)>5)return;const r=canvas.getBoundingClientRect();pointer.set((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1);ray.setFromCamera(pointer,camera);const hits=ray.intersectObject(root,true);if(hits.length){let p=hits[0].object;while(p&&p!==root&&!p.userData.structure)p=p.parent;const obj=p&&p!==root?(p.userData.structure||p):findStructureNode(hits[0].object,ancestorSystem(hits[0].object));if(obj)selectStructure(obj)}});
+function setLayer(name,on){if(systems[name])systems[name].visible=on;const inp=document.querySelector(`[data-layer="${name}"]`);if(inp)inp.checked=on}
+document.querySelectorAll('[data-layer]').forEach(i=>i.addEventListener('change',()=>setLayer(i.dataset.layer,i.checked)));
+function preset(name){SYSTEMS.forEach(s=>setLayer(s,name==='all'||s===name));document.querySelectorAll('[data-preset]').forEach(b=>b.classList.toggle('active',b.dataset.preset===name));if(name==='all')$('#opacity').value=32;applyOpacity()}
+document.querySelectorAll('[data-preset]').forEach(b=>b.onclick=()=>preset(b.dataset.preset));
+function applyOpacity(){const v=Number($('#opacity').value);$('#opacityValue').textContent=v+'%';if(!systems.skin)return;systems.skin.traverse(o=>{if(o.isMesh){const m=o.material;if(!m.userData.baseOpacity)m.userData.baseOpacity=m.opacity??1;m.transparent=v<100;m.opacity=v/100;m.depthWrite=v>85}})}$('#opacity').oninput=applyOpacity;
+const bodySystemRules={
+ skeletal:{layers:['skeleton'],terms:[]}, muscular:{layers:['muscles'],terms:[]}, nervous:{layers:['nerves'],terms:['brain','cerebr','spinal','nerve','gangli','neuron']},
+ respiratory:{layers:['organs'],terms:['lung','bronch','trache','laryn','pharyn','respirat','diaphragm']},
+ digestive:{layers:['organs'],terms:['liver','stomach','intestin','colon','rectum','esoph','pancrea','gall','duoden','digest','appendix','spleen']},
+ cardiovascular:{layers:['organs','vessels'],terms:['heart','aorta','arter','vein','vena','capillar','cardiac','blood','atri','ventric']},
+ urinary:{layers:['organs'],terms:['kidney','renal','ureter','bladder','urethra','urinary']},
+ reproductive:{layers:['organs'],terms:['testis','testicle','penis','prostate','seminal','vas_defer','epidid','reproduct']},
+ endocrine:{layers:['organs'],terms:['thyroid','adrenal','pituitary','hypophysis','pineal','parathyroid','endocrine','pancrea']},
+ lymphatic:{layers:['organs'],terms:['lymph','thymus','spleen','tonsil']}
+};
+function chooseBodySystem(key){
+ if(!root)return;
+ const allMeshes=[];root.traverse(o=>{if(o.isMesh)allMeshes.push(o)});
+ document.querySelectorAll('[data-body-system]').forEach(b=>b.classList.toggle('active',b.dataset.bodySystem===key));
+ if(key==='all'){
+  allMeshes.forEach(m=>m.visible=m.userData.baseVisible!==false);
+  SYSTEMS.forEach(s=>setLayer(s,s!=='muscles'));
+  $('#systemNote').textContent='نمای کلی بدن؛ همه لایه‌های اصلی در دسترس هستند.';
+  return;
+ }
+ const rule=bodySystemRules[key];
+ SYSTEMS.forEach(s=>setLayer(s,rule.layers.includes(s)));
+ if(rule.terms.length){
+  let count=0;
+  allMeshes.forEach(m=>{
+   const sys=m.userData.system||ancestorSystem(m)||'';
+   if(!rule.layers.includes(sys)){m.visible=false;return;}
+   const parts=[];let n=m;while(n&&n!==root){if(n.name)parts.push(n.name);n=n.parent}
+   const hay=parts.join(' ').toLowerCase();
+   const match=rule.terms.some(t=>hay.includes(t));
+   m.visible=match && m.userData.baseVisible!==false;
+   if(match)count++;
+  });
+  const fa=document.querySelector(`[data-body-system="${key}"]`).textContent;
+  $('#systemNote').textContent=count?`${fa}: ${count} جزء از مدل بر اساس نام ساختارها نمایش داده شده است.`:`در فایل سه‌بعدی فعلی نام‌گذاری کافی برای جداسازی دقیق این دستگاه پیدا نشد؛ لایه مربوطه نمایش داده شده است.`;
+  if(!count)allMeshes.forEach(m=>{const sys=m.userData.system||ancestorSystem(m)||'';m.visible=rule.layers.includes(sys)&&m.userData.baseVisible!==false});
+ }else{
+  allMeshes.forEach(m=>{const sys=m.userData.system||ancestorSystem(m)||'';m.visible=rule.layers.includes(sys)&&m.userData.baseVisible!==false});
+  $('#systemNote').textContent='لایه اختصاصی این دستگاه نمایش داده شده است.';
+ }
+}
+document.querySelectorAll('[data-body-system]').forEach(b=>b.addEventListener('click',()=>chooseBodySystem(b.dataset.bodySystem)));
+function view(angle){if(!root)return;root.rotation.y=angle;controls.target.set(0,1,0);controls.update()}$('#front').onclick=()=>view(0);$('#back').onclick=()=>view(Math.PI);$('#leftView').onclick=()=>view(-Math.PI/2);$('#rightView').onclick=()=>view(Math.PI/2);$('#reset').onclick=()=>{if(!initialCamera)return;root.rotation.y=0;camera.position.copy(initialCamera.position);controls.target.copy(initialCamera.target);controls.update()};$('#spin').onclick=e=>{spinning=!spinning;e.currentTarget.classList.toggle('active',spinning)};$('#isolate').onclick=()=>{if(!selected)return;const sys=ancestorSystem(selected);SYSTEMS.forEach(s=>setLayer(s,s===sys))};$('#showAll').onclick=()=>{preset('all');chooseBodySystem('all')};$('#zoomIn').onclick=()=>{camera.position.sub(controls.target).multiplyScalar(.85)};$('#zoomOut').onclick=()=>{camera.position.sub(controls.target).multiplyScalar(1.15)};$('#full').onclick=()=>{if(!document.fullscreenElement)viewer.requestFullscreen?.();else document.exitFullscreen?.()};$('#search').addEventListener('input',e=>buildStructureList(e.target.value));
+function showError(e){console.error(e);$('#loading').style.display='none';$('#errorModal').classList.add('show')}$('#closeError').onclick=()=>$('#errorModal').classList.remove('show');
+</script>
+</body></html>
